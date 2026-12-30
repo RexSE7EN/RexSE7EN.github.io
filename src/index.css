@@ -1,1 +1,18 @@
+/* Custom Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen&display=swap');
+
 @import "tailwindcss";
+
+@theme {
+  --font-silkscreen: "Silkscreen", sans-serif;
+  /* --font-silkscreen--font-variation-settings: "wght" 400; */
+  --font-silkscreen-bold: "Silkscreen", sans-serif;
+  /* --font-silkscreen-bold--font-variation-settings: "wght" 700;   */
+  --color-primary: purple-700;
+  /* --color-secondary: # */
+  
+}
+
+html, body {
+  @apply overscroll-none bg-slate-700;
+}

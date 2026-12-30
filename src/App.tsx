@@ -7,7 +7,7 @@ function App() {
   const [count, setCount] = useState(0);
 
   return (
-    <section className="flex flex-1 flex-col items-center justify-evenly bg-slate-700 text-white">
+    <section className="flex flex-1 flex-col items-center justify-center bg-slate-700 text-white">
       <PortfolioHeading />
       <CounterDisplay count={count} />
       <IncrementButton onClick={() => setCount((currentCount) => currentCount + 1)} />

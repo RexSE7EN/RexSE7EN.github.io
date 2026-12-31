@@ -14,7 +14,13 @@ function Navbar() {
     <>
       {/* Top Nav */}
       <div className="flex gap-5 h-16 w-screen items-center p-4 sm:pl-7 md:pl-10 sm:pr-7 md:pr-10 text-white bg-slate-800">
-        <div className="flex-1"><SiDungeonsanddragons size={40} /></div>  
+        <div className="flex-1">
+          {!isDarkMode ? (
+            <img src="/seven_logo.svg" alt="RexSE7EN" className="h-13 w-auto" />
+          ) : (
+            <img src="/seven_logo_light.svg" alt="RexSE7EN" className="h-13 w-auto" />
+          )}
+        </div>  
         {/* Desktop */}
         <div className="hidden md:block flex-1 font-silkscreen font-extrabold text-[18px]">
           <nav className="flex justify-center items-center gap-5">

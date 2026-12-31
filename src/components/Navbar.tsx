@@ -1,10 +1,8 @@
 import { RiMoonClearLine } from "react-icons/ri";
 import { PiSunHorizonBold } from "react-icons/pi";
 import { GiHamburgerMenu } from "react-icons/gi";
-import { SiDungeonsanddragons } from "react-icons/si";
 import { useState } from "react";
 import Marquee from "@tavosud/sky-marquee";
-
 
 function Navbar() {
   const [isDarkMode, setDarkMode] = useState(true);

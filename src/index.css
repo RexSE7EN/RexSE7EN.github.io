@@ -14,5 +14,5 @@
 }
 
 html, body {
-  @apply overscroll-none bg-slate-700;
+  @apply overscroll-none bg-slate-700 font-silkscreen;
 }
